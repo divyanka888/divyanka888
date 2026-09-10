@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:D9A521&height=120&section=header&text=Divyanka%20Pagare&fontSize=40&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
 </div>
 
@@ -153,4 +153,4 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9A521,100:0D1117&height=80&section=footer" width="100%"/>
-</div>
+</div> -->
