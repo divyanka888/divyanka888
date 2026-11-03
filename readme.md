@@ -139,14 +139,14 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyanka-pagare&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyanka-11&theme=github_dark" />
 </p>
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyanka-pagare&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=D9A521&icon_color=D9A521" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=divyanka-pagare&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=D9A521" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyanka-11&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=D9A521&icon_color=D9A521" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=divyanka-11&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=D9A521" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=divyanka-pagare&theme=github-dark-blue&hide_border=true&background=0D1117&fire=D9A521&ring=D9A521" />
+  <img src="https://streak-stats.demolab.com?user=divyanka-11&theme=github-dark-blue&hide_border=true&background=0D1117&fire=D9A521&ring=D9A521" />
 </p>
 
 ---
