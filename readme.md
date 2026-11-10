@@ -18,14 +18,16 @@
 
 ## About Me
 
-I build backend systems the way I'd want to inherit them — clean, tested, and boring in the best way. Right now that means going deep on Java and Spring Boot: payment flows, security, and the kind of production detail (CI pipelines, sandbox testing, real error handling) that doesn't show up in a tutorial.
+I'm a Software Developer with 1 year of industry experience at Cogoport, interested in building scalable, reliable, and maintainable software. I enjoy working across backend and full-stack development, with a focus on Java, Spring Boot, Kafka, and the MERN stack.
 
+Currently, I'm strengthening my understanding of system design, backend architecture, and distributed systems while practicing DSA every day. I'm always curious about emerging technologies and enjoy exploring better ways to solve complex, real-world problems.
+<!---
 - 🎓 **B.E. Computer Engineering** — PVGCOE, 2025 · GPA 8.76/10
 - 💼 Full-stack experience across **Cogoport** and **Sumago Infotech**
 - 🔧 Currently deep in **Java Spring Boot**, building toward fintech-grade backend roles
 - 🧩 Actively building **CampusEdge** — a placement portal for my alma mater, approved by TPO & Principal
 - 🏆 Rising Star Award · First Runner-Up, Project Competition
-
+--->
 ---
 
 ## Experience
