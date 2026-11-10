@@ -94,12 +94,12 @@ A college placement portal for PVGCOE — hyperlocal, verified placement data: s
 <tr>
 <td width="50%" valign="top">
 
-### 🛍️ [Java E-Commerce Backend](https://github.com/divyanka-pagare/E-Commerce-Backend)
-A 12-week production-grade backend build: JWT auth, JPA Specifications for catalog search, Redis-backed cart, Stripe payments with idempotency, Kafka notifications, and full observability.
+### 🛍️ [School Advisors](https://github.com/divyanka-11/School_Advisors)
+A school advisory project that helps parents find the best school for their child by evaluating key aspects of each school, providing location-based school listings, and redirecting to official school websites.
 
-`Spring Boot` `Redis` `Kafka` `Stripe` `Prometheus / Grafana`
+`HTML` `CSS` `JavaScript` `Bootstrap` `React.js` `React Bootstrap` `Node.js` `Express.js` `MongoDB`
 
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka-pagare/E-Commerce-Backend)
+[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka-11/School_Advisors)
 
 </td>
 <td width="50%" valign="top">
