@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-D9A521?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanka1111/) 
 [![Email](https://img.shields.io/badge/Gmail-Reach%20Out-D9A521?style=flat-square&logo=gmail&logoColor=white)](mailto:divyankapagaretech@gmail.com) 
-[![Profile Views](https://komarev.com/ghpvc/?username=divyanka-8888&style=flat-square&color=D9A521)](https://github.com/divyanka-8888)
+[![Profile Views](https://komarev.com/ghpvc/?username=divyanka888&style=flat-square&color=D9A521)](https://github.com/divyanka888)
 
 </div>
 
@@ -72,22 +72,22 @@ Currently, I'm strengthening my understanding of system design, backend architec
 <tr>
 <td width="50%" valign="top">
 
-### 💳 [Razorpay Payment Gateway API](https://github.com/divyanka-8888/payment-gateway-api)
+### 💳 [Razorpay Payment Gateway API](https://github.com/divyanka888/payment-gateway-api)
 Production-style payment backend with secure auth, sandbox-tested transaction flows, and a green CI pipeline.
 
 `Java 17` `Spring Boot` `Spring Security / JWT` `MySQL` `GitHub Actions`
 
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka-8888/payment-gateway-api)
+[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/payment-gateway-api)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [CampusEdge](https://github.com/divyanka-8888/CampusGuide)
+### 🎓 [CampusEdge](https://github.com/divyanka888/CampusGuide)
 A college placement portal for PVGCOE — hyperlocal, verified placement data: senior interview experiences, alumni mentorship, real placement stats. Approved by TPO & Principal.
 
 `Spring Boot` `React` `PostgreSQL`
 
-[![Repo](https://img.shields.io/badge/Backend-181717?style=flat-square&logo=github)](https://github.com/divyanka-8888/Campus-Edge) [![Repo](https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github)](https://github.com/divyanka-8888/campus-edge-frontend) 
+[![Repo](https://img.shields.io/badge/Backend-181717?style=flat-square&logo=github)](https://github.com/divyanka888/Campus-Edge) [![Repo](https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github)](https://github.com/divyanka888/campus-edge-frontend) 
 
 </td>
 </tr>
@@ -99,17 +99,17 @@ A school advisory project that helps parents find the best school for their chil
 
 `HTML` `CSS` `JavaScript` `Bootstrap` `React.js` `React Bootstrap` `Node.js` `Express.js` `MongoDB`
 
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka-8888/School_Advisors)
+[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/School_Advisors)
 
 </td>
 <td width="50%" valign="top">
 
-### 🗂️ [Student Management System](https://github.com/divyanka-8888/crud-java-swing)
+### 🗂️ [Student Management System](https://github.com/divyanka888/crud-java-swing)
 Java Swing application with QR-code attendance (token expiry, WiFi & device-fingerprint validation), bulk attendance marking, and fee-collection analytics dashboards.
 
 `Java Swing` `MySQL` `ZXing`
 
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka-8888/crud-java-swing)
+[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/crud-java-swing)
 
 </td>
 </tr>
@@ -119,7 +119,7 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 
 ## Coding Profiles
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/divyankapagare/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/divyanka888/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/pagaredivyanka/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/divyanka-11)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/divyanka11)
@@ -141,14 +141,14 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyanka-8888&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyanka888&theme=github_dark" />
 </p>
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyanka-8888&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=D9A521&icon_color=D9A521" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=divyanka-8888&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=D9A521" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyanka888&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=D9A521&icon_color=D9A521" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=divyanka888&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=D9A521" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=divyanka-8888&theme=github-dark-blue&hide_border=true&background=0D1117&fire=D9A521&ring=D9A521" />
+  <img src="https://streak-stats.demolab.com?user=divyanka888&theme=github-dark-blue&hide_border=true&background=0D1117&fire=D9A521&ring=D9A521" />
 </p>
 
 ---
