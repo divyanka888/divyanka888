@@ -97,7 +97,7 @@ A college placement portal for PVGCOE — hyperlocal, verified placement data: s
 ### 🛍️ [School Advisors](https://github.com/divyanka-8888/School_Advisors)
 A school advisory project that helps parents find the best school for their child by evaluating key aspects of each school, providing location-based school listings, and redirecting to official school websites.
 
-`HTML` `CSS` `JavaScript` `Bootstrap` `React.js` `React Bootstrap` `Node.js` `Express.js` `MongoDB`
+`JavaScript` `React.js` `React Bootstrap` `Node.js` `Express.js` `MongoDB`
 
 [![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/School_Advisors)
 
