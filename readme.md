@@ -75,7 +75,7 @@ I enjoy solving complex engineering problems with clean code, thoughtful archite
 `React` `Node.js` `MongoDB` `REST APIs`
 
 ---
-
+<!--
 ## Projects
 
 <table>
@@ -124,7 +124,7 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 </td>
 </tr>
 </table>
-
+-->
 ---
 
 ### 🏆 Achievements & Leadership
