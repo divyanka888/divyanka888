@@ -29,6 +29,17 @@ I enjoy solving complex engineering problems with clean code, thoughtful archite
 --->
 ---
 
+## Technologies I Work With
+
+**Languages:** Java · JavaScript · Python · C++ <br>
+**Backend:** Spring Boot · Spring Security · Hibernate · Node.js · Express.js · REST APIs · Microservices <br>
+**Frontend:** React · Redux · Angular · Next.js <br>
+**Databases & Caching:** PostgreSQL · MySQL · MongoDB · Redis <br>
+**Cloud & DevOps:** AWS (EC2, EKS) · Docker · Kubernetes · Kafka · GitHub Actions · Git <br>
+**Practices:** System Design · Clean Architecture · Testing · Observability · CI/CD <br>
+
+---
+
 ## Experience
 
 **Software Development Engineer · Cogoport** · `April 2025 – Feb 2026`
@@ -116,6 +127,19 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 
 ---
 
+### 🏆 Achievements & Leadership
+
+- 💡 Solved **350+ LeetCode problems**, strengthening DSA and problem-solving skills.
+- 🚀 Solved **150+ problems on GeeksforGeeks**, completed the **60 Days of POTD Challenge**, and earned the **ExpertPOTDSolver Badge**.
+- 🥇 Secured **1st Runner-Up among 50+ teams** in a multi-branch project competition organized by Sumago Infotech.
+- ⭐ Received the **Rising Star Award** during my MERN Stack internship at Sumago Technologies.
+- 👩‍💻 Led a **14-member girls' technical community**, encouraging DSA practice, programming, and placement preparation.
+- 🎯 Served as **Training & Placement Student Coordinator** at PVGCOE, coordinating placement drives and recruiter interactions.
+- 🎤 Coordinated PVG SkillUp Club and organized technical events on **AI and React.js**.
+- 🌱 Mentored a US-based student in Python through practical, hands-on coding sessions.
+
+---
+
 ## Coding Profiles
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/divyanka888/)
@@ -123,17 +147,6 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/divyanka-11)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/divyanka11)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/divyanka_pagare)
-
----
-
-## Technologies I Work With
-
-**Languages:** Java · JavaScript · Python · C++ <br>
-**Backend:** Spring Boot · Spring Security · Hibernate · Node.js · Express.js · REST APIs · Microservices <br>
-**Frontend:** React · Redux · Angular · Next.js <br>
-**Databases & Caching:** PostgreSQL · MySQL · MongoDB · Redis <br>
-**Cloud & DevOps:** AWS (EC2, EKS) · Docker · Kubernetes · Kafka · GitHub Actions · Git <br>
-**Practices:** System Design · Clean Architecture · Testing · Observability · CI/CD <br>
 
 ---
 
