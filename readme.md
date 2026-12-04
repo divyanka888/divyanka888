@@ -20,13 +20,7 @@
 
 I'm a Software Developer with 1 year of industry experience at Cogoport, passionate about building robust, scalable backend systems using Java, Spring Boot, and Kafka. 
 I enjoy solving complex engineering problems with clean code, thoughtful architecture, and a focus on reliability and performance. Continuously exploring system design and distributed systems while sharpening my problem-solving skills through daily DSA practice.
-<!---
-- 🎓 **B.E. Computer Engineering** — PVGCOE, 2025 · GPA 8.76/10
-- 💼 Full-stack experience across **Cogoport** and **Sumago Infotech**
-- 🔧 Currently deep in **Java Spring Boot**, building toward fintech-grade backend roles
-- 🧩 Actively building **CampusEdge** — a placement portal for my alma mater, approved by TPO & Principal
-- 🏆 Rising Star Award · First Runner-Up, Project Competition
---->
+
 ---
 
 ## Technologies I Work With
@@ -45,10 +39,7 @@ I enjoy solving complex engineering problems with clean code, thoughtful archite
 **Software Development Engineer · Cogoport** · `April 2025 – Feb 2026`
 *Mumbai, Maharashtra, India · Full-time*
 
-- Built backend services using **Next.js**, REST APIs, and workflow orchestration with **Netflix Conductor**
-- Reduced workflow execution latency by **30%** through optimized service communication
-- Designed resilient API orchestration with retries, validation, and async processing
-- Automated document extraction pipelines, improving operational throughput by **40%**
+Built scalable backend services and automated workflows using Next.js, REST APIs, and Netflix Conductor, reducing execution latency by 30% and improving operational throughput by 40%.
 
 `Next.js` `REST APIs` `Netflix Conductor` `Distributed Systems`
 
@@ -57,9 +48,7 @@ I enjoy solving complex engineering problems with clean code, thoughtful archite
 **Java Development Intern · Infosys Springboard** · `Jun 2024 – Aug 2024`
 *Virtual · Internship*
 
-- Designed a Spring Boot application using Controller–Service–DAO architecture
-- Built and optimized **25+ REST APIs** for order management in a food delivery system
-- Improved backend service performance by **20%** through query optimization
+Designed a Spring Boot food-delivery backend with 25+ REST APIs, Controller–Service–DAO architecture, and optimized database queries, improving service performance by 20%.
 
 `Java` `Spring Boot` `REST APIs` `SQL`
 
@@ -68,64 +57,11 @@ I enjoy solving complex engineering problems with clean code, thoughtful archite
 **Full Stack Developer Intern · Sumago Infotech** · `Dec 2023 – Feb 2024`
 *Nashik, Maharashtra, India · Internship*
 
-- Built a full-stack advisory platform using **React** and **Node.js**
-- Implemented geo-filtering for location-based search, cutting query latency by **35%**
-- Platform scaled to serve **20+ institutions**
+Built a React and Node.js advisory platform with location-based search, reducing query latency by 35% and supporting 20+ institutions.
 
 `React` `Node.js` `MongoDB` `REST APIs`
 
----
-<!--
-## Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💳 [Razorpay Payment Gateway API](https://github.com/divyanka888/payment-gateway-api)
-Production-style payment backend with secure auth, sandbox-tested transaction flows, and a green CI pipeline.
-
-`Java 17` `Spring Boot` `Spring Security / JWT` `MySQL` `GitHub Actions`
-
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/payment-gateway-api)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 [CampusEdge](https://github.com/divyanka888/CampusGuide)
-A college placement portal for PVGCOE — hyperlocal, verified placement data: senior interview experiences, alumni mentorship, real placement stats. Approved by TPO & Principal.
-
-`Spring Boot` `React` `PostgreSQL`
-
-[![Repo](https://img.shields.io/badge/Backend-181717?style=flat-square&logo=github)](https://github.com/divyanka888/Campus-Edge) [![Repo](https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github)](https://github.com/divyanka888/campus-edge-frontend) 
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛍️ [School Advisors](https://github.com/divyanka-8888/School_Advisors)
-A school advisory project that helps parents find the best school for their child by evaluating key aspects of each school, providing location-based school listings, and redirecting to official school websites.
-
-`JavaScript` `React.js` `React Bootstrap` `Node.js` `Express.js` `MongoDB`
-
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/School_Advisors)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗂️ [Student Management System](https://github.com/divyanka888/crud-java-swing)
-Java Swing application with QR-code attendance (token expiry, WiFi & device-fingerprint validation), bulk attendance marking, and fee-collection analytics dashboards.
-
-`Java Swing` `MySQL` `ZXing`
-
-[![Repo](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/divyanka888/crud-java-swing)
-
-</td>
-</tr>
-</table>
--->
----
+--- 
 
 ### 🏆 Achievements & Leadership
 
@@ -144,10 +80,11 @@ Java Swing application with QR-code attendance (token expiry, WiFi & device-fing
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/divyanka888/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/pagaredivyanka/)
+<!--
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/divyanka-11)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/divyanka11)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/divyanka_pagare)
-
+-->
 ---
 
 ## GitHub Analytics
