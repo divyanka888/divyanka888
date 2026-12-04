@@ -18,9 +18,8 @@
 
 ## About Me
 
-I'm a Software Developer with 1 year of industry experience at Cogoport, interested in building scalable, reliable, and maintainable software. I enjoy working across backend and full-stack development, with a focus on Java, Spring Boot, Kafka, and the MERN stack.
-
-Currently, I'm strengthening my understanding of system design, backend architecture, and distributed systems while practicing DSA every day. I'm always curious about emerging technologies and enjoy exploring better ways to solve complex, real-world problems.
+I'm a Software Developer with 1 year of industry experience at Cogoport, passionate about building robust, scalable backend systems using Java, Spring Boot, and Kafka. 
+I enjoy solving complex engineering problems with clean code, thoughtful architecture, and a focus on reliability and performance. Continuously exploring system design and distributed systems while sharpening my problem-solving skills through daily DSA practice.
 <!---
 - 🎓 **B.E. Computer Engineering** — PVGCOE, 2025 · GPA 8.76/10
 - 💼 Full-stack experience across **Cogoport** and **Sumago Infotech**
